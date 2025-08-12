@@ -1,2 +1,1 @@
-# dialogue-strategies
-[LiLT 2025] Learning Neuro-symbolic Dialogue Strategies for Interactive Symbol Grounding 
+See [https://github.com/assistive-autonomy/dialogue-strategies](https://github.com/assistive-autonomy/dialogue-strategies) for the codebase
